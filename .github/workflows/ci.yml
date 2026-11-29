@@ -1,0 +1,83 @@
+# CI Workflow for HW5 - Substitution Report
+#
+# This workflow runs only when you start it by hand: on GitHub, open the Actions
+# tab, choose "CI", and click "Run workflow".
+#
+# In most projects, CI runs automatically on every push and pull request, with a
+# trigger like this instead of `workflow_dispatch`:
+#
+#   on:
+#     push:
+#       branches: [main]
+#     pull_request:
+#       branches: [main]
+#
+# We don't do that here because your repository is private: GitHub Actions minutes
+# for private repositories come out of your personal account's free monthly
+# quota, which other courses may need too. Run the checks in your container
+# first (`make check` and `make perf`), and use CI to confirm.
+#
+# Every job runs inside the same Docker image you develop in (see
+# .devcontainer/), with all tools and Python packages preinstalled, so a command
+# that passes in your container should pass here, and on Gradescope, too.
+#
+# Jobs:
+# 1. quality   - Linting (ruff)
+# 2. tests     - The report's tests (pytest)
+# 3. consumer  - The Broadcast Stats team's check (consumers/); if it fails,
+#                passes only when perf_budget.toml allows breaking changes
+# 4. perf      - Counts the report's costs; fails until Tasks 1 and 2 are done,
+#                and once perf_budget.toml exists (Task 3), whenever the report
+#                goes over its budget
+
+name: CI
+
+on:
+  workflow_dispatch:
+
+env:
+  PYTHONPATH: src
+
+jobs:
+  quality:
+    name: Code Quality (lint)
+    runs-on: ubuntu-latest
+    container: ghcr.io/brandeis-cosi-106b/hw5-fa26:latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run linter (ruff)
+        run: ruff check src/ tests/ consumers/
+
+  tests:
+    name: Tests
+    runs-on: ubuntu-latest
+    container: ghcr.io/brandeis-cosi-106b/hw5-fa26:latest
+    needs: quality
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run the report's tests
+        run: pytest
+
+  consumer:
+    name: Downstream (broadcast_notes)
+    runs-on: ubuntu-latest
+    container: ghcr.io/brandeis-cosi-106b/hw5-fa26:latest
+    needs: tests
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run the Broadcast Stats team's check
+        run: pytest consumers/ || python -m subs_report.perf --breaking-allowed
+
+  perf:
+    name: Performance
+    runs-on: ubuntu-latest
+    container: ghcr.io/brandeis-cosi-106b/hw5-fa26:latest
+    needs: tests
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Count costs and compare with the targets and the budget
+        run: python -m subs_report.perf --strict

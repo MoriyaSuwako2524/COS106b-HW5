@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+
+# uv
+.uv/
+
+# Generated site output
+site/
+
+# Editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+
+# Profiles (make memprofile, memray flamegraph)
+memprofile.bin
+memprofile.html
+

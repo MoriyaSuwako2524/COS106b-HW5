@@ -1,0 +1,350 @@
+Substitution report: World Cup 2026
+
+Early substitutions (more than 10 minutes before the team's average)
+  2026-06-11  s-aceae6  South Africa                56'  (average 69.2)  Estadio Azteca
+  2026-06-12  s-dc8e61  USA                         46'  (average 77.3)  SoFi Stadium
+  2026-06-12  s-8ff7b1  Paraguay                    46'  (average 76.6)  SoFi Stadium
+  2026-06-12  s-ac2574  Paraguay                    62'  (average 76.6)  SoFi Stadium
+  2026-06-13  s-f48548  Switzerland                 65'  (average 81.9)  Levi's Stadium
+  2026-06-13  s-cc7ff9  Switzerland                 65'  (average 81.9)  Levi's Stadium
+  2026-06-13  s-108110  Brazil                      46'  (average 68.1)  MetLife Stadium
+  2026-06-13  s-4bd2c8  Brazil                      46'  (average 68.1)  MetLife Stadium
+  2026-06-13  s-80e3a7  Morocco                     64'  (average 75.0)  MetLife Stadium
+  2026-06-13  s-0e765c  Morocco                     64'  (average 75.0)  MetLife Stadium
+  2026-06-13  s-f9b170  Turkey                      46'  (average 74.3)  BC Place
+  2026-06-13  s-7f6dbb  Australia                   61'  (average 75.4)  BC Place
+  2026-06-13  s-290016  Turkey                      62'  (average 74.3)  BC Place
+  2026-06-14  s-2f750c  Curaçao                     46'  (average 75.3)  NRG Stadium
+  2026-06-14  s-787d2d  Curaçao                     65'  (average 75.3)  NRG Stadium
+  2026-06-14  s-deb254  Côte d'Ivoire               56'  (average 73.2)  Lincoln Financial Field
+  2026-06-14  s-18a30b  Côte d'Ivoire               56'  (average 73.2)  Lincoln Financial Field
+  2026-06-14  s-4c7149  Ecuador                     56'  (average 68.0)  Lincoln Financial Field
+  2026-06-15  s-9d0e78  Cabo Verde                  61'  (average 71.5)  Mercedes-Benz Stadium
+  2026-06-15  s-2bd0ee  Cabo Verde                  61'  (average 71.5)  Mercedes-Benz Stadium
+  2026-06-15  s-dd9dd4  Cabo Verde                  61'  (average 71.5)  Mercedes-Benz Stadium
+  2026-06-15  s-ad8ea0  Belgium                     56'  (average 68.7)  Lumen Field
+  2026-06-15  s-39416b  Belgium                     56'  (average 68.7)  Lumen Field
+  2026-06-15  s-eebb58  Uruguay                     46'  (average 64.4)  Hard Rock Stadium
+  2026-06-15  s-cf6f02  Uruguay                     46'  (average 64.4)  Hard Rock Stadium
+  2026-06-15  s-71a5fc  Iran                        46'  (average 65.8)  SoFi Stadium
+  2026-06-15  s-884583  Iran                        53'  (average 65.8)  SoFi Stadium
+  2026-06-16  s-406775  Argentina                   46'  (average 74.7)  Arrowhead Stadium
+  2026-06-16  s-01883f  Argentina                   55'  (average 74.7)  Arrowhead Stadium
+  2026-06-16  s-929e8a  Argentina                   55'  (average 74.7)  Arrowhead Stadium
+  2026-06-16  s-ac9df9  Austria                     46'  (average 63.1)  Levi's Stadium
+  2026-06-17  s-461863  Portugal                    46'  (average 66.8)  NRG Stadium
+  2026-06-17  s-721233  Congo DR                    57'  (average 72.3)  NRG Stadium
+  2026-06-17  s-06f6f0  Croatia                     58'  (average 71.4)  AT&T Stadium
+  2026-06-17  s-91bc49  Ghana                       46'  (average 66.1)  BMO Field
+  2026-06-17  s-2ce015  Panama                      63'  (average 76.5)  BMO Field
+  2026-06-17  s-02264c  Panama                      63'  (average 76.5)  BMO Field
+  2026-06-17  s-6be48c  Uzbekistan                  46'  (average 69.4)  Estadio Azteca
+  2026-06-17  s-b1594d  Uzbekistan                  46'  (average 69.4)  Estadio Azteca
+  2026-06-18  s-7a31e6  South Africa                46'  (average 69.2)  Mercedes-Benz Stadium
+  2026-06-18  s-d5beb8  Czech Republic              55'  (average 68.1)  Mercedes-Benz Stadium
+  2026-06-18  s-fabe66  Czech Republic              55'  (average 68.1)  Mercedes-Benz Stadium
+  2026-06-18  s-df500a  Qatar                       40'  (average 63.7)  BC Place
+  2026-06-18  s-6a99eb  Canada                      46'  (average 69.4)  BC Place
+  2026-06-18  s-37c430  Qatar                       46'  (average 63.7)  BC Place
+  2026-06-18  s-3b4529  Qatar                       46'  (average 63.7)  BC Place
+  2026-06-18  s-90f631  Canada                      56'  (average 69.4)  BC Place
+  2026-06-19  s-e1e5bd  Australia                   46'  (average 75.4)  Lumen Field
+  2026-06-19  s-5273e3  Australia                   46'  (average 75.4)  Lumen Field
+  2026-06-19  s-6653f2  Australia                   46'  (average 75.4)  Lumen Field
+  2026-06-19  s-1414d7  Australia                   61'  (average 75.4)  Lumen Field
+  2026-06-19  s-378e19  Scotland                    60'  (average 77.1)  Gillette Stadium
+  2026-06-19  s-86c71d  Brazil                      40'  (average 68.1)  Lincoln Financial Field
+  2026-06-19  s-ea86cc  Haiti                       46'  (average 69.5)  Lincoln Financial Field
+  2026-06-19  s-548118  Haiti                       46'  (average 69.5)  Lincoln Financial Field
+  2026-06-19  s-f40647  Turkey                      46'  (average 74.3)  Levi's Stadium
+  2026-06-19  s-1cebf6  Paraguay                    46'  (average 76.6)  Levi's Stadium
+  2026-06-19  s-95e534  Turkey                      60'  (average 74.3)  Levi's Stadium
+  2026-06-19  s-c3fa06  Turkey                      60'  (average 74.3)  Levi's Stadium
+  2026-06-20  s-e81ee2  Netherlands                 46'  (average 76.9)  NRG Stadium
+  2026-06-20  s-c455ee  Sweden                      55'  (average 73.7)  NRG Stadium
+  2026-06-20  s-f53656  Sweden                      55'  (average 73.7)  NRG Stadium
+  2026-06-20  s-bb0743  Sweden                      55'  (average 73.7)  NRG Stadium
+  2026-06-20  s-b1cfc8  Netherlands                 59'  (average 76.9)  NRG Stadium
+  2026-06-20  s-6defb6  Netherlands                 59'  (average 76.9)  NRG Stadium
+  2026-06-20  s-00e6c2  Germany                     46'  (average 70.1)  BMO Field
+  2026-06-20  s-80d313  Germany                     60'  (average 70.1)  BMO Field
+  2026-06-20  s-3edf55  Germany                     60'  (average 70.1)  BMO Field
+  2026-06-20  s-4d7442  Germany                     60'  (average 70.1)  BMO Field
+  2026-06-20  s-3169f6  Ecuador                     46'  (average 68.0)  Arrowhead Stadium
+  2026-06-20  s-711847  Tunisia                     46'  (average 72.4)  Estadio BBVA
+  2026-06-20  s-bdcce6  Tunisia                     46'  (average 72.4)  Estadio BBVA
+  2026-06-21  s-ad1f00  Spain                       46'  (average 74.4)  Mercedes-Benz Stadium
+  2026-06-21  s-072fb0  Spain                       46'  (average 74.4)  Mercedes-Benz Stadium
+  2026-06-21  s-19ccb9  Saudi Arabia                46'  (average 67.5)  Mercedes-Benz Stadium
+  2026-06-21  s-7900eb  Saudi Arabia                46'  (average 67.5)  Mercedes-Benz Stadium
+  2026-06-21  s-2343dc  Spain                       61'  (average 74.4)  Mercedes-Benz Stadium
+  2026-06-21  s-c6ebd1  Spain                       61'  (average 74.4)  Mercedes-Benz Stadium
+  2026-06-21  s-baabdb  Iran                        46'  (average 65.8)  SoFi Stadium
+  2026-06-21  s-a146ae  Belgium                     58'  (average 68.7)  SoFi Stadium
+  2026-06-21  s-4d9321  Belgium                     58'  (average 68.7)  SoFi Stadium
+  2026-06-21  s-9b5f7d  Belgium                     58'  (average 68.7)  SoFi Stadium
+  2026-06-21  s-26c18d  Cabo Verde                  46'  (average 71.5)  Hard Rock Stadium
+  2026-06-21  s-ba3044  Cabo Verde                  58'  (average 71.5)  Hard Rock Stadium
+  2026-06-21  s-7e7e53  Cabo Verde                  58'  (average 71.5)  Hard Rock Stadium
+  2026-06-21  s-dd7545  Egypt                       41'  (average 73.8)  BC Place
+  2026-06-22  s-e757ec  Argentina                   57'  (average 74.7)  AT&T Stadium
+  2026-06-22  s-e2b7b6  Argentina                   64'  (average 74.7)  AT&T Stadium
+  2026-06-22  s-f9401c  Argentina                   64'  (average 74.7)  AT&T Stadium
+  2026-06-22  s-41322a  Iraq                        26'  (average 57.8)  Lincoln Financial Field
+  2026-06-22  s-c68de2  Norway                      13'  (average 71.1)  MetLife Stadium
+  2026-06-22  s-59df99  Norway                      46'  (average 71.1)  MetLife Stadium
+  2026-06-22  s-8c26f7  Senegal                     54'  (average 71.9)  MetLife Stadium
+  2026-06-22  s-b31c75  Senegal                     54'  (average 71.9)  MetLife Stadium
+  2026-06-22  s-579a7d  Algeria                     46'  (average 70.6)  Levi's Stadium
+  2026-06-22  s-f0005d  Algeria                     46'  (average 70.6)  Levi's Stadium
+  2026-06-23  s-6f67d3  Portugal                    46'  (average 66.8)  NRG Stadium
+  2026-06-23  s-9e1a29  Portugal                    46'  (average 66.8)  NRG Stadium
+  2026-06-23  s-1029fd  Uzbekistan                  46'  (average 69.4)  NRG Stadium
+  2026-06-23  s-f17ad6  Uzbekistan                  46'  (average 69.4)  NRG Stadium
+  2026-06-23  s-792d70  England                     65'  (average 75.4)  Gillette Stadium
+  2026-06-23  s-94d0f8  England                     65'  (average 75.4)  Gillette Stadium
+  2026-06-23  s-5a41c4  Croatia                     46'  (average 71.4)  BMO Field
+  2026-06-23  s-67a97e  Croatia                     46'  (average 71.4)  BMO Field
+  2026-06-23  s-144efd  Congo DR                    46'  (average 72.3)  Estadio Akron
+  2026-06-23  s-8b128d  Congo DR                    57'  (average 72.3)  Estadio Akron
+  2026-06-23  s-fa19d0  Colombia                    58'  (average 72.7)  Estadio Akron
+  2026-06-23  s-8c8a7b  Colombia                    58'  (average 72.7)  Estadio Akron
+  2026-06-24  s-33b0cb  Bosnia and Herzegovina      46'  (average 67.2)  Lumen Field
+  2026-06-24  s-1d5134  Bosnia and Herzegovina      46'  (average 67.2)  Lumen Field
+  2026-06-24  s-59cc4b  Qatar                       46'  (average 63.7)  Lumen Field
+  2026-06-24  s-a5dc5d  Canada                      58'  (average 69.4)  BC Place
+  2026-06-24  s-ad058b  Canada                      58'  (average 69.4)  BC Place
+  2026-06-24  s-6fc330  Canada                      58'  (average 69.4)  BC Place
+  2026-06-24  s-e446b9  Scotland                    46'  (average 77.1)  Hard Rock Stadium
+  2026-06-24  s-1e9717  South Korea                 46'  (average 65.2)  Estadio BBVA
+  2026-06-24  s-15ef4a  South Korea                 46'  (average 65.2)  Estadio BBVA
+  2026-06-24  s-8305b8  South Korea                 46'  (average 65.2)  Estadio BBVA
+  2026-06-24  s-5617ce  Czech Republic              56'  (average 68.1)  Estadio Azteca
+  2026-06-25  s-516587  Côte d'Ivoire               46'  (average 73.2)  Lincoln Financial Field
+  2026-06-25  s-1fd582  Curaçao                     61'  (average 75.3)  Lincoln Financial Field
+  2026-06-25  s-3cee65  Germany                     46'  (average 70.1)  MetLife Stadium
+  2026-06-25  s-bcb958  Germany                     60'  (average 70.1)  MetLife Stadium
+  2026-06-25  s-62ea40  Germany                     60'  (average 70.1)  MetLife Stadium
+  2026-06-25  s-87a52f  Sweden                      37'  (average 73.7)  AT&T Stadium
+  2026-06-25  s-41bc17  Japan                       39'  (average 73.5)  AT&T Stadium
+  2026-06-25  s-a0a769  Paraguay                    46'  (average 76.6)  Levi's Stadium
+  2026-06-25  s-fc2baa  Australia                   58'  (average 75.4)  Levi's Stadium
+  2026-06-25  s-8934be  USA                         58'  (average 77.3)  SoFi Stadium
+  2026-06-26  s-c5cd68  Iraq                        16'  (average 57.8)  BMO Field
+  2026-06-26  s-f13cf9  Iraq                        46'  (average 57.8)  BMO Field
+  2026-06-26  s-d20933  Senegal                     56'  (average 71.9)  BMO Field
+  2026-06-26  s-3f4d4a  Senegal                     56'  (average 71.9)  BMO Field
+  2026-06-26  s-859692  Senegal                     56'  (average 71.9)  BMO Field
+  2026-06-26  s-0d2bdc  Senegal                     58'  (average 71.9)  BMO Field
+  2026-06-26  s-e98ac5  Norway                      46'  (average 71.1)  Gillette Stadium
+  2026-06-26  s-22d590  Norway                      46'  (average 71.1)  Gillette Stadium
+  2026-06-26  s-29797c  Uruguay                     45'  (average 64.4)  Estadio Akron
+  2026-06-26  s-2a398e  Uruguay                     46'  (average 64.4)  Estadio Akron
+  2026-06-26  s-e044a0  Spain                       60'  (average 74.4)  Estadio Akron
+  2026-06-26  s-bae0fe  Spain                       60'  (average 74.4)  Estadio Akron
+  2026-06-26  s-b7c51b  Saudi Arabia                33'  (average 67.5)  NRG Stadium
+  2026-06-26  s-fddc00  Saudi Arabia                46'  (average 67.5)  NRG Stadium
+  2026-06-26  s-e0564d  Cabo Verde                  61'  (average 71.5)  NRG Stadium
+  2026-06-26  s-b573f9  Cabo Verde                  61'  (average 71.5)  NRG Stadium
+  2026-06-26  s-5c7554  New Zealand                 46'  (average 72.3)  BC Place
+  2026-06-26  s-343378  New Zealand                 46'  (average 72.3)  BC Place
+  2026-06-26  s-37af91  Belgium                     56'  (average 68.7)  BC Place
+  2026-06-26  s-798ec6  Egypt                       14'  (average 73.8)  Lumen Field
+  2026-06-26  s-2998a9  Egypt                       46'  (average 73.8)  Lumen Field
+  2026-06-26  s-ddbf45  Egypt                       46'  (average 73.8)  Lumen Field
+  2026-06-26  s-8302d6  Iran                        46'  (average 65.8)  Lumen Field
+  2026-06-26  s-944416  Egypt                       57'  (average 73.8)  Lumen Field
+  2026-06-27  s-1beea9  Panama                      46'  (average 76.5)  MetLife Stadium
+  2026-06-27  s-11f617  England                     63'  (average 75.4)  MetLife Stadium
+  2026-06-27  s-701e8e  England                     63'  (average 75.4)  MetLife Stadium
+  2026-06-27  s-c817ec  Ghana                       46'  (average 66.1)  Lincoln Financial Field
+  2026-06-27  s-ffae13  Ghana                       46'  (average 66.1)  Lincoln Financial Field
+  2026-06-27  s-f04e12  Congo DR                    51'  (average 72.3)  Mercedes-Benz Stadium
+  2026-06-27  s-14eaf0  Uzbekistan                  58'  (average 69.4)  Mercedes-Benz Stadium
+  2026-06-27  s-621ecd  Uzbekistan                  58'  (average 69.4)  Mercedes-Benz Stadium
+  2026-06-27  s-3ccaeb  Portugal                    46'  (average 66.8)  Hard Rock Stadium
+  2026-06-27  s-069c3d  Portugal                    46'  (average 66.8)  Hard Rock Stadium
+  2026-06-27  s-51aecc  Colombia                    60'  (average 72.7)  Hard Rock Stadium
+  2026-06-27  s-f5b72b  Colombia                    60'  (average 72.7)  Hard Rock Stadium
+  2026-06-27  s-ed096d  Austria                     46'  (average 63.1)  Arrowhead Stadium
+  2026-06-27  s-813e70  Austria                     46'  (average 63.1)  Arrowhead Stadium
+  2026-06-27  s-87858e  Austria                     46'  (average 63.1)  Arrowhead Stadium
+  2026-06-27  s-0f81c5  Jordan                      46'  (average 78.9)  AT&T Stadium
+  2026-06-27  s-f0f1ac  Jordan                      46'  (average 78.9)  AT&T Stadium
+  2026-06-27  s-f97148  Argentina                   60'  (average 74.7)  AT&T Stadium
+  2026-06-27  s-144716  Argentina                   60'  (average 74.7)  AT&T Stadium
+  2026-06-27  s-d37ae7  Argentina                   60'  (average 74.7)  AT&T Stadium
+  2026-06-28  s-30e3e9  South Africa                46'  (average 69.2)  SoFi Stadium
+  2026-06-28  s-478a19  Canada                      59'  (average 69.4)  SoFi Stadium
+  2026-06-28  s-c643b8  Canada                      59'  (average 69.4)  SoFi Stadium
+  2026-06-29  s-a3a539  Brazil                      46'  (average 68.1)  NRG Stadium
+  2026-06-29  s-1da82e  Germany                     46'  (average 70.1)  Gillette Stadium
+  2026-06-29  s-acaead  Paraguay                    55'  (average 76.6)  Gillette Stadium
+  2026-06-29  s-f0193a  Paraguay                    57'  (average 76.6)  Gillette Stadium
+  2026-06-30  s-e3ccb9  Côte d'Ivoire               60'  (average 73.2)  AT&T Stadium
+  2026-06-30  s-0f9fbd  Côte d'Ivoire               60'  (average 73.2)  AT&T Stadium
+  2026-06-30  s-64daef  Ecuador                     46'  (average 68.0)  Estadio Azteca
+  2026-06-30  s-5c87e8  Ecuador                     46'  (average 68.0)  Estadio Azteca
+  2026-06-30  s-efd2d5  Mexico                      59'  (average 71.8)  Estadio Azteca
+  2026-07-01  s-e90243  England                     60'  (average 75.4)  Mercedes-Benz Stadium
+  2026-07-01  s-0816fc  England                     60'  (average 75.4)  Mercedes-Benz Stadium
+  2026-07-01  s-e5fd71  Belgium                     46'  (average 68.7)  Lumen Field
+  2026-07-01  s-87ba47  Belgium                     56'  (average 68.7)  Lumen Field
+  2026-07-01  s-e63fb5  Belgium                     56'  (average 68.7)  Lumen Field
+  2026-07-01  s-d88029  Bosnia and Herzegovina      51'  (average 67.2)  Levi's Stadium
+  2026-07-01  s-eb3893  Bosnia and Herzegovina      51'  (average 67.2)  Levi's Stadium
+  2026-07-01  s-9b3b33  Bosnia and Herzegovina      51'  (average 67.2)  Levi's Stadium
+  2026-07-02  s-eaa785  Austria                     46'  (average 63.1)  SoFi Stadium
+  2026-07-02  s-c57756  Austria                     46'  (average 63.1)  SoFi Stadium
+  2026-07-02  s-c5a7e3  Croatia                     46'  (average 71.4)  BMO Field
+  2026-07-02  s-d4182f  Algeria                     58'  (average 70.6)  BC Place
+  2026-07-02  s-614d2d  Algeria                     58'  (average 70.6)  BC Place
+  2026-07-02  s-aaf3e0  Switzerland                 70'  (average 81.9)  BC Place
+  2026-07-02  s-0f3e57  Switzerland                 70'  (average 81.9)  BC Place
+  2026-07-03  s-26ad17  Australia                   46'  (average 75.4)  AT&T Stadium
+  2026-07-03  s-5b0af7  Argentina                   63'  (average 74.7)  Hard Rock Stadium
+  2026-07-03  s-33660a  Argentina                   63'  (average 74.7)  Hard Rock Stadium
+  2026-07-03  s-a5c40c  Colombia                     8'  (average 72.7)  Arrowhead Stadium
+  2026-07-03  s-49295f  Ghana                       13'  (average 66.1)  Arrowhead Stadium
+  2026-07-03  s-99ba44  Colombia                    46'  (average 72.7)  Arrowhead Stadium
+  2026-07-04  s-d7a8e3  Morocco                     22'  (average 75.0)  NRG Stadium
+  2026-07-04  s-0260a2  Morocco                     63'  (average 75.0)  NRG Stadium
+  2026-07-04  s-2ea07a  Morocco                     63'  (average 75.0)  NRG Stadium
+  2026-07-04  s-1b4b53  Paraguay                    58'  (average 76.6)  Lincoln Financial Field
+  2026-07-04  s-fe0ca1  Paraguay                    61'  (average 76.6)  Lincoln Financial Field
+  2026-07-04  s-ea3a3e  France                      61'  (average 71.1)  Lincoln Financial Field
+  2026-07-05  s-6e98e1  Norway                      46'  (average 71.1)  MetLife Stadium
+  2026-07-05  s-8844bc  Norway                      46'  (average 71.1)  MetLife Stadium
+  2026-07-05  s-8f9038  Brazil                      58'  (average 68.1)  MetLife Stadium
+  2026-07-05  s-8c276c  Mexico                      46'  (average 71.8)  Estadio Azteca
+  2026-07-05  s-820e59  England                     57'  (average 75.4)  Estadio Azteca
+  2026-07-05  s-c7da20  Mexico                      61'  (average 71.8)  Estadio Azteca
+  2026-07-05  s-4532a4  Mexico                      61'  (average 71.8)  Estadio Azteca
+  2026-07-06  s-0b5b74  Portugal                    56'  (average 66.8)  AT&T Stadium
+  2026-07-06  s-1cf22c  Belgium                     21'  (average 68.7)  Lumen Field
+  2026-07-06  s-427575  USA                         46'  (average 77.3)  Lumen Field
+  2026-07-06  s-785062  USA                         59'  (average 77.3)  Lumen Field
+  2026-07-07  s-b7b0f4  Egypt                       46'  (average 73.8)  Mercedes-Benz Stadium
+  2026-07-07  s-1cfb8b  Switzerland                 46'  (average 81.9)  BC Place
+  2026-07-07  s-281a03  Switzerland                 71'  (average 81.9)  BC Place
+  2026-07-09  s-0870d1  Morocco                     62'  (average 75.0)  Gillette Stadium
+  2026-07-09  s-72d9da  Morocco                     62'  (average 75.0)  Gillette Stadium
+  2026-07-10  s-f789f7  Spain                       55'  (average 74.4)  SoFi Stadium
+  2026-07-10  s-d9c78e  Spain                       55'  (average 74.4)  SoFi Stadium
+  2026-07-11  s-944e87  England                     46'  (average 75.4)  Hard Rock Stadium
+  2026-07-11  s-46e9b4  England                     46'  (average 75.4)  Hard Rock Stadium
+  2026-07-11  s-835fa5  Norway                      60'  (average 71.1)  Hard Rock Stadium
+  2026-07-14  s-131afa  France                      30'  (average 71.1)  AT&T Stadium
+  2026-07-14  s-6b996f  France                      46'  (average 71.1)  AT&T Stadium
+  2026-07-14  s-b1a7bf  France                      57'  (average 71.1)  AT&T Stadium
+  2026-07-15  s-66684c  Argentina                   64'  (average 74.7)  Mercedes-Benz Stadium
+  2026-07-18  s-fd4120  France                      46'  (average 71.1)  Hard Rock Stadium
+  2026-07-18  s-6c1e95  France                      46'  (average 71.1)  Hard Rock Stadium
+  2026-07-18  s-80e289  France                      46'  (average 71.1)  Hard Rock Stadium
+  2026-07-18  s-4cdaf2  France                      46'  (average 71.1)  Hard Rock Stadium
+  2026-07-18  s-ca350c  England                     46'  (average 75.4)  Hard Rock Stadium
+  2026-07-19  s-d6d570  Argentina                   44'  (average 74.7)  MetLife Stadium
+  2026-07-19  s-81bc6b  Argentina                   46'  (average 74.7)  MetLife Stadium
+  2026-07-19  s-add0c7  Argentina                   58'  (average 74.7)  MetLife Stadium
+  2026-07-19  s-e0db69  Spain                       62'  (average 74.4)  MetLife Stadium
+  2026-07-19  s-8d3494  Spain                       62'  (average 74.4)  MetLife Stadium
+
+Substitutions per team
+  Algeria                     19
+  Argentina                   42
+  Australia                   19
+  Austria                     20
+  Belgium                     31
+  Bosnia and Herzegovina      20
+  Brazil                      23
+  Cabo Verde                  21
+  Canada                      25
+  Colombia                    22
+  Congo DR                    20
+  Croatia                     18
+  Curaçao                     13
+  Czech Republic              14
+  Côte d'Ivoire               20
+  Ecuador                     18
+  Egypt                       25
+  England                     39
+  France                      33
+  Germany                     21
+  Ghana                       19
+  Haiti                       13
+  Iran                        12
+  Iraq                        15
+  Japan                       20
+  Jordan                      15
+  Mexico                      25
+  Morocco                     29
+  Netherlands                 21
+  New Zealand                 15
+  Norway                      28
+  Panama                      13
+  Paraguay                    25
+  Portugal                    24
+  Qatar                       15
+  Saudi Arabia                15
+  Scotland                    15
+  Senegal                     21
+  South Africa                13
+  South Korea                 15
+  Spain                       38
+  Sweden                      20
+  Switzerland                 32
+  Tunisia                     15
+  Turkey                      15
+  USA                         22
+  Uruguay                     12
+  Uzbekistan                  15
+
+Average substitution minute
+  Algeria                   70.6
+  Argentina                 74.7
+  Australia                 75.4
+  Austria                   63.1
+  Belgium                   68.7
+  Bosnia and Herzegovina    67.2
+  Brazil                    68.1
+  Cabo Verde                71.5
+  Canada                    69.4
+  Colombia                  72.7
+  Congo DR                  72.3
+  Croatia                   71.4
+  Curaçao                   75.3
+  Czech Republic            68.1
+  Côte d'Ivoire             73.2
+  Ecuador                   68.0
+  Egypt                     73.8
+  England                   75.4
+  France                    71.1
+  Germany                   70.1
+  Ghana                     66.1
+  Haiti                     69.5
+  Iran                      65.8
+  Iraq                      57.8
+  Japan                     73.5
+  Jordan                    78.9
+  Mexico                    71.8
+  Morocco                   75.0
+  Netherlands               76.9
+  New Zealand               72.3
+  Norway                    71.1
+  Panama                    76.5
+  Paraguay                  76.6
+  Portugal                  66.8
+  Qatar                     63.7
+  Saudi Arabia              67.5
+  Scotland                  77.1
+  Senegal                   71.9
+  South Africa              69.2
+  South Korea               65.2
+  Spain                     74.4
+  Sweden                    73.7
+  Switzerland               81.9
+  Tunisia                   72.4
+  Turkey                    74.3
+  USA                       77.3
+  Uruguay                   64.4
+  Uzbekistan                69.4

@@ -1,0 +1,16 @@
+{
+  "name": "COSI 106B - HW5",
+  "image": "ghcr.io/brandeis-cosi-106b/hw5-fa26:latest",
+  "remoteUser": "vscode",
+  "containerEnv": {
+    "PYTHONPATH": "${containerWorkspaceFolder}/src"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "charliermarsh.ruff"
+      ]
+    }
+  }
+}
