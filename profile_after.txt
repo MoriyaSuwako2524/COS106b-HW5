@@ -1,0 +1,52 @@
+CPU profile (cProfile), full tournament, sorted by cumulative time
+         54401 function calls in 0.010 seconds
+
+   Ordered by: cumulative time
+   List reduced from 39 to 20 due to restriction <20>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.010    0.010 report.py:71(build_report)
+     2000    0.003    0.000    0.006    0.000 subs.py:37(parse_sub)
+        1    0.001    0.001    0.005    0.005 report.py:104(write_early_subs)
+        1    0.001    0.001    0.005    0.005 report.py:40(calc_average_minutes)
+    16000    0.002    0.000    0.002    0.000 subs.py:40(<genexpr>)
+       80    0.000    0.000    0.001    0.000 client.py:85(list_subs)
+    16000    0.001    0.000    0.001    0.000 {method 'split' of 'str' objects}
+     2000    0.001    0.000    0.001    0.000 <string>:2(__init__)
+     2000    0.001    0.000    0.001    0.000 subs.py:30(minute)
+       80    0.000    0.000    0.000    0.000 client.py:94(<listcomp>)
+     2000    0.000    0.000    0.000    0.000 report.py:60(team_name)
+       80    0.000    0.000    0.000    0.000 {built-in method builtins.sum}
+     2000    0.000    0.000    0.000    0.000 client.py:50(_sub)
+     2080    0.000    0.000    0.000    0.000 client.py:96(<genexpr>)
+      247    0.000    0.000    0.000    0.000 report.py:119(early_line)
+       64    0.000    0.000    0.000    0.000 __init__.py:183(dumps)
+       48    0.000    0.000    0.000    0.000 client.py:115(get_team)
+       64    0.000    0.000    0.000    0.000 encoder.py:183(encode)
+      247    0.000    0.000    0.000    0.000 report.py:65(stadium_name)
+     2000    0.000    0.000    0.000    0.000 {method 'partition' of 'str' objects}
+
+
+
+Memory profile (memray), full tournament: peak 22.5 KB
+total: held at the peak by this function and everything it called
+own:   held at the peak by allocations in this function itself
+
+     total       own  blocks  function (file)
+    22.3KB     1.1KB       4  build_report (src/subs_report/report.py)
+    11.7KB     1.5KB       1  calc_average_minutes (src/subs_report/report.py)
+     9.4KB     0.3KB       2  write_early_subs (src/subs_report/report.py)
+     8.6KB     5.0KB      81  parse_sub (src/subs_report/subs.py)
+     7.3KB     0.4KB       4  list_subs (src/subs_report/client.py)
+     6.9KB     0.6KB       4  <listcomp> (src/subs_report/client.py)
+     6.2KB     6.2KB      51  _sub (src/subs_report/client.py)
+     3.6KB     3.6KB      70  <genexpr> (src/subs_report/subs.py)
+     1.5KB     1.5KB       1  <dictcomp> (src/subs_report/report.py)
+     1.5KB     1.5KB       1  team_name (src/subs_report/report.py)
+     0.4KB     0.4KB       1  stadium_name (src/subs_report/report.py)
+     0.2KB     0.2KB       1  (not in Python code)
+     0.0KB     0.0KB       1  write (src/subs_report/perf.py)
+     0.0KB     0.0KB       1  _receive (src/subs_report/client.py)
+
+Wrote memprofile.bin (not for committing; see `memray flamegraph memprofile.bin`).
+

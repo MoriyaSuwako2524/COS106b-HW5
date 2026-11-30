@@ -1,0 +1,28 @@
+make perf: build_report on World Cup 2026, first 26 matches and all 104
+
+                              26 matches     104 matches
+Substitutions                        243           1,000
+Round trips                           84             144
+  get_stadium                         16              16
+  get_team                            48              48
+  list_subs                           20              80
+Parses (parse_sub)                   486           2,000
+Peak memory                        18 KB           18 KB
+Data received                      41 KB          157 KB
+Wall time (info only)            0.001 s         0.004 s
+CPU time (info only)             0.001 s         0.004 s
+Report correct                       yes             yes
+
+Target                                         yours  target
+CPU: parses per substitution                    2.00    2.00   met
+Round trips, as a multiple of the target        1.37    1.00   not met
+Memory: bytes added per extra substitution      0.69   25.00   met
+Broadcast Stats check (consumers/)                             passes
+
+Round-trip target: 75 for 26 matches, 105 for 104.
+Round trips, memory, Broadcast Stats check: 2 of 3. Keeping all three isn't expected (see ARTIFACT.md, Task 2).
+
+Task 2 score (a signal for the grader, not a grade): 100 of 100.
+  Memory target met; round trips are 1.37x the target (80 at 2x, 100 at 1.4x or less).
+
+Budget: no perf_budget.toml yet (Task 3: make budget writes it).
