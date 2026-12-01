@@ -23,7 +23,7 @@ breaking_changes=True lets the Broadcast Stats team's check fail without
 failing CI.
 """
 
-from .perf import MEMORY_SCORE, PARSES_PER_SUB, ROUND_TRIP_SCORE, STARTER_PEAK, Costs, RunInfo
+from .perf import MEMORY_NOISE, MEMORY_SCORE, PARSES_PER_SUB, ROUND_TRIP_SCORE, STARTER_PEAK, Costs, RunInfo
 
 
 def from_requirement(run: RunInfo) -> Costs:
@@ -58,8 +58,21 @@ def from_baseline(cost: Costs) -> Costs:
     Round trips and parses come out the same on every computer. Peak memory
     can differ by about 1 KB between your laptop and the dev container (and
     CI runs in the container).
+
+    Headroom per line:
+
+    - round trips and parses: none. They are counts, the same on every
+      computer, so any increase is a real change to the report.
+    - peak memory: MEMORY_NOISE (2 KB), enough for the laptop/container
+      difference and no more.
+    - breaking changes: allowed only if the report already breaks the check.
     """
-    raise NotImplementedError("Task 3: please write from_baseline")
+    return Costs(
+        round_trips=cost.round_trips,
+        parses=cost.parses,
+        peak_memory=cost.peak_memory + MEMORY_NOISE,
+        breaking_changes=cost.breaking_changes,
+    )
 
 
 def chosen(cost: Costs, run: RunInfo) -> Costs:
@@ -70,6 +83,21 @@ def chosen(cost: Costs, run: RunInfo) -> Costs:
     it: no line is looser than from_requirement's, and breaking_changes is
     True only if the report really does break the Broadcast Stats team's check.
 
-    Why I chose it: (please say why here)
+    Why I chose it: the stricter of the two on every line. The requirement
+    only says when the report becomes unacceptable; on its own it would let
+    round trips grow from 144 to 210 and peak memory grow about tenfold
+    without CI noticing. The baseline catches any regression from what the
+    report costs today, and taking the minimum with the requirement keeps
+    every line within what the assignment allows even if the baseline were
+    ever measured on a more expensive report. breaking_changes stays False:
+    this report keeps the Broadcast Stats team's check passing, and a later
+    change that breaks it should fail CI rather than slip through.
     """
-    raise NotImplementedError("Task 3: please write chosen")
+    base = from_baseline(cost)
+    limit = from_requirement(run)
+    return Costs(
+        round_trips=min(base.round_trips, limit.round_trips),
+        parses=min(base.parses, limit.parses),
+        peak_memory=min(base.peak_memory, limit.peak_memory),
+        breaking_changes=cost.breaking_changes,
+    )

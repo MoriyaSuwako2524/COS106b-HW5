@@ -1,0 +1,20 @@
+# Task 3: the report's performance budget, written by `make budget`.
+# CI and the grader only read this file; they never recompute it. Its
+# numbers stay the same until you run `make budget` again.
+
+# What the report cost on the full tournament when make budget ran.
+# breaking_changes: whether the report broke the Broadcast Stats team's check.
+[recorded]
+round_trips = 144
+parses = 2000
+peak_memory = 18721  # bytes, about 18 KB
+breaking_changes = false
+
+# What budget.chosen in src/subs_report/budget.py gave for those costs.
+# CI fails if the report goes over any of these. breaking_changes = true
+# means the Broadcast Stats team's check may fail without failing CI.
+[budget]
+round_trips = 144
+parses = 2000
+peak_memory = 20769  # bytes, about 20 KB
+breaking_changes = false
